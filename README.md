@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/nryogesh/leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/nryogesh/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/nryogesh/leetcode/tree/master/0268-missing-number) |
+| [0292-nim-game](https://github.com/nryogesh/leetcode/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/nryogesh/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/nryogesh/leetcode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/nryogesh/leetcode/tree/master/0367-valid-perfect-square) |
@@ -326,14 +327,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/nryogesh/leetcode/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/nryogesh/leetcode/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/nryogesh/leetcode/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/nryogesh/leetcode/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/nryogesh/leetcode/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/nryogesh/leetcode/tree/master/1025-divisor-game) |
 ## Heap (Priority Queue)
 |  |
@@ -354,4 +358,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0584-find-customer-referee](https://github.com/nryogesh/leetcode/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/nryogesh/leetcode/tree/master/0595-big-countries) |
 | [0620-not-boring-movies](https://github.com/nryogesh/leetcode/tree/master/0620-not-boring-movies) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/nryogesh/leetcode/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/nryogesh/leetcode/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
