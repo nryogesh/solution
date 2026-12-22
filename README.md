@@ -363,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0511-game-play-analysis-i](https://github.com/nryogesh/leetcode/tree/master/0511-game-play-analysis-i) |
 | [0577-employee-bonus](https://github.com/nryogesh/leetcode/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/nryogesh/leetcode/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/nryogesh/leetcode/tree/master/0595-big-countries) |
